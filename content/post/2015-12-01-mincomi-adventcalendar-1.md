@@ -135,5 +135,5 @@ APKを抜き出して分解したり、内部の処理を見ると言うこと�
 よろしくお願いします。
 
  [1]: https://www.mincomi.jp/
- [2]: (https://www.mincomi.jp/)
+ [2]: https://www.mincomi.jp/
  [3]: https://twitter.com/neyuki_rei
